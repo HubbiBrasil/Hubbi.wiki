@@ -4,7 +4,7 @@
 
 ### O que é o Hubbi?
 
-O Hubbi é o aplicativo que coloca a rede na palma da sua mão. Com ele você pode ter acesso a todas as informações da rede, criar e acompanhar tarefas, organizar os eventos da rede, definir escalas, mandar comunicados e enviar mensagens à outros colaboradores. Tudo isso em um só lugar para ***eliminar*** ineficiências causadas por email, papéis, grupos de whatsapp, etc. O hubbi está disponível em um _aplicativo_ para download e em uma plataforma web.
+O Hubbi é o aplicativo que coloca a rede na palma da sua mão. Com ele você pode ter acesso a todas as informações que precisa, criar e acompanhar tarefas, organizar os eventos da rede, definir escalas, mandar comunicados e enviar mensagens a outros colaboradores. Tudo isso em um só lugar para ***eliminar*** ineficiências causadas por e-mail, papéis, grupos de whatsapp, etc. O hubbi está disponível em um aplicativo para download e em uma plataforma web.
 
 
 ****Aplicativo****  
