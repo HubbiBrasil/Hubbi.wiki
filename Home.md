@@ -13,7 +13,7 @@ O aplicativo que hoje só está disponível na versão Android, tem todas as fun
 ****Plataforma Web****  
 A plataforma web pode ser acessada tanto pelo computador, como pelo navegador do celular (IOS ou android). Lá podem ser feitas as mesmas coisas que no aplicativo, mas ainda contém uma dashboard onde os administradores podem acompanhar dados sobre o engajamento da rede na plataforma.
 
-### Funcionalidades
+# Funcionalidades
 
 1. #### Manuais  
 Manuais Operacionais são documentações (pdf, video, texto, fluxograma, áudio) usados para transmitir conhecimentos e passar os  procedimentos padrões para pessoas no momento do seu treinamento ou quando surgirem dúvidas. Funciona como uma pasta de Google Drive, um repositório online de documentos que permite buscar e visualizar todas as informações e instruções para a execução de suas tarefas.
@@ -48,10 +48,10 @@ A escala é um conjunto de acontecimentos sequenciais que dizem respeito ao reve
 10. #### Mural  
 O feed é o ambiente em que todas as informações (tarefas, chats, comunicados, eventos, escalas, procedimentos...) que são relevantes para aquele usuário em particular aparecem sempre que o aplicativo é aberto.
 
-### Comece a usar 
+# Comece a usar 
 Baixe o app... 
 
-## Principais dúvidas  
+# Principais dúvidas  
 ##### Como arrumar o perfil?  
 ##### Precisa de internet pra usar? (O que da pra fazer sem internet?)  
 ##### Como cadastrar um novo colaborador?  
